@@ -1,0 +1,6 @@
+{
+  "name": "SoundLab",
+  "description": "Professional audio cutter, merger, converter, audio extractor from video, voice recorder with background music, ringtone maker, and audio looper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
